@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sorry Palak 💔</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(120deg, #ff758c, #ff7eb3);
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+    .container {
+        padding: 40px 20px;
+        animation: fadeIn 2s ease;
+    }
+    h1 {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+    h2 {
+        font-weight: normal;
+        margin-bottom: 30px;
+    }
+    .card {
+        background: rgba(255,255,255,0.15);
+        border-radius: 20px;
+        padding: 30px;
+        max-width: 600px;
+        margin: auto;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+    p {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+    button {
+        margin-top: 25px;
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 30px;
+        background: #fff;
+        color: #ff4b7d;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    button:hover {
+        transform: scale(1.1);
+        background: #ffe6ee;
+    }
+    .hidden {
+        display: none;
+        margin-top: 25px;
+        font-size: 20px;
+    }
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(30px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+    .heart {
+        position: fixed;
+        font-size: 20px;
+        animation: float 5s linear infinite;
+    }
+    @keyframes float {
+        0% {transform: translateY(100vh); opacity: 0;}
+        50% {opacity: 1;}
+        100% {transform: translateY(-10vh); opacity: 0;}
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Palak 💖</h1>
+    <h2>Ye sirf ek page nahi, mera dil hai…</h2>
+
+    <div class="card">
+        <p>
+            Mujhse sabse badi galti ho gayi 😔  
+            Do mahine tak chup rehna, bina soche samjhe…  
+            Par ek baat sach hai Palak 💕  
+            Main ek din bhi tujhe bhoola nahi.
+        </p>
+
+        <p>
+            Agar khamoshi meri galti thi,  
+            to ye page mera maafi-nama hai 🙏  
+            Tu naraaz hai, haq hai tera…  
+            Par meri zindagi mein jo jagah teri hai,  
+            wo aaj bhi wahi hai ❤️
+        </p>
+
+        <button onclick="showMessage()">Click karo Palak 🌸</button>
+
+        <div id="msg" class="hidden">
+            💌  
+            Agar tu ek baar muskura de na…  
+            to main phir kabhi tujhe  
+            yun akela mehsoos nahi hone dunga 🫂  
+            <br><br>
+            **I’m really sorry Palak 😞  
+            Please maan jao 💖**
+        </div>
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("msg").style.display = "block";
+}
+
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+}, 300);
+</script>
+
+</body>
+</html>
